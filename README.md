@@ -29,7 +29,7 @@ A modern web application for extracting and viewing metadata from Figma files. B
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/darkxdd/figma-metadata-viewer.git
+git clone https://github.com/ep0chzero/figma-metadata-viewer.git
 cd figma-metadata-viewer
 ```
 
@@ -202,7 +202,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you encounter any issues or have questions:
 
-1. Check the [Issues](https://github.com/darkxdd/figma-metadata-viewer/issues) page
+1. Check the [Issues](https://github.com/ep0chzero/figma-metadata-viewer/issues) page
 2. Create a new issue if your problem isn't already reported
 3. Provide as much detail as possible, including error messages and steps to reproduce
 
